@@ -49,6 +49,12 @@ Result:
 <details>
   <summary>merge(obj1, obj2)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/602305bd-e043-4a58-bf56-900ef273bfb7)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/0528a761-bfb8-46cf-ab70-999b678d70cc)
+
 
 </details>
 
@@ -148,6 +154,14 @@ Result:
 
 <details>
   <summary>parseJson(json)</summary>
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/726ec61a-aecc-4c2e-aea3-1ffbf1913890)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/19e411a9-fe3a-4d8d-a58a-56866c1c7ccd)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/a42f29a3-8550-4c53-bd2f-9bf2fddd90d5)
 
 
 </details>
