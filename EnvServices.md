@@ -116,6 +116,7 @@ Below are all currently method available to call (with examples from RunBotics a
 <details>
   <summary>concat(arg1, arg2)</summary>
 It's method to concat two arrays.
+
 ![image](https://github.com/runbotics/runbotics/assets/41999745/311a7b8d-7d9c-4e5f-b7ac-f392f65cb705)
 
 ![image](https://github.com/runbotics/runbotics/assets/41999745/3c05793a-0f69-49ee-ae27-46c3fad291bf)
@@ -123,6 +124,7 @@ It's method to concat two arrays.
 ![image](https://github.com/runbotics/runbotics/assets/41999745/eb5dd5aa-1511-416c-a3cc-47d4ffd8d726)
 
 Result:
+
 ![image](https://github.com/runbotics/runbotics/assets/41999745/0e3da177-86cb-47d5-94d4-564a88ce9d2b)
 
 
