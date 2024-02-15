@@ -38,6 +38,11 @@ Below are all currently method available to call (with examples from RunBotics a
 <details>
   <summary>slice(value, start, end)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/b33b91d0-e448-4bf7-967c-9b219b95e10b)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/391c3f63-b72e-4de8-80a4-fc0ccd439e85)
 
 </details>
 
@@ -115,7 +120,6 @@ Below are all currently method available to call (with examples from RunBotics a
 
 <details>
   <summary>concat(arg1, arg2)</summary>
-It's method to concat two arrays.
 
 ![image](https://github.com/runbotics/runbotics/assets/41999745/311a7b8d-7d9c-4e5f-b7ac-f392f65cb705)
 
