@@ -165,12 +165,24 @@ Result:
 <details>
   <summary>isBlank(value)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/3bb5412b-45d3-4e4b-b2e3-e3fb3e4af17a)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/58048fe6-cb53-42e7-86ea-f04177071e80)
 
 </details>
 
 <details>
   <summary>push(array, newElement)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/1c741ec8-6da5-46e2-bc26-cc1d64c7e969)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/aa15122a-3b63-422e-a2f1-1dd0c0c173c2)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/3648af1d-c057-4a54-9057-05089d0ee7b1)
 
 </details>
 
@@ -193,12 +205,22 @@ Result:
 <details>
   <summary>split(arg1, splitter)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/ec0cebd9-7440-4707-8259-1d54099d0e7f)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/22ae0cc7-9e0b-4df5-b4dd-21c761518a18)
 
 </details>
 
 <details>
   <summary>splitAndPick(arg1, splitter, pick)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/f37f73aa-86be-4b48-b2e5-5f51db266f3b)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/71bea1c7-9425-4908-8cfe-455626f324e8)
 
 </details>
 
