@@ -295,18 +295,37 @@ Result:
 <details>
   <summary>getLastWorkingDayOfCurrentMonth(format?)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/df18d15e-7b92-4d67-a2e4-c5934c690169)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/19bfaa5e-1b4d-413b-b705-03bb0dcc5986)
 
 </details>
 
 <details>
   <summary>getLastWorkingDayOfFutureMonth(monthNumber, format?)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/7732f217-ff93-46cb-b144-90c6816d0add)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/b9836ef5-fae4-4c60-aa2c-78df720f533d)
 
 </details>
 
 <details>
   <summary>objFromArray(arr, key?)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/2064094e-52d0-4670-b88d-ecd285fa40fa)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/af6983a1-abdd-4499-99d1-73687c20535c)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/59bcc600-06ca-4d34-a221-6cc3160e6431)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/fff99422-02e1-474f-97aa-5495eb60d83c)
 
 </details>
 
