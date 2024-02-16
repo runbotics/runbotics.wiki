@@ -332,17 +332,40 @@ Result:
 <details>
   <summary>readEnv(key)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/52f02546-ae39-42ac-8ae7-90f4b1fd2fcb)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/f848c62c-0e86-4788-b468-270e86a576a0)
 
 </details>
 
 <details>
   <summary>jsonToPrettyHTML(object)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/1f8ab321-fab5-4490-88de-14a689034608)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/0d961a5f-fb72-4218-ab9b-f298e0d1e89c)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/95f3c76b-4240-4a0d-b0da-1f4bb3fcecc8)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/c0d8d30d-9799-4aea-a662-129b756ba65c)
 
 </details>
 
 <details>
   <summary>roundAll(object)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/9a5e4f7b-4ce7-469b-b006-bb3e58b8b8a7)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/29829265-6e48-4867-a816-fffdea146fab)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/a9af5d56-6105-466b-92b0-5ecdc400ca5f)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/2bf41a38-333c-4576-93e0-d30be158a1cd)
 
 </details>
