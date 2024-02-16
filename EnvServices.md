@@ -106,30 +106,59 @@ Result:
 <details>
   <summary>getLastElemIdx(arg)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/9d71090d-4424-4a7d-93c2-ff7822f84e7e)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/e19c5e81-64c3-42df-ad68-7872f9dada48)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/503bcf4c-db51-44bf-a87b-44fa3d2aac6a)
 
 </details>
 
 <details>
   <summary>jsonAsString(arg)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/0dbde579-205d-4f9f-81d8-9c18da312f0b)
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/23319069-3b62-4a4b-8b48-c6275c12a98a)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/c2ec9cc9-ed4b-4c7c-abf0-517f644896bf)
 
 </details>
 
 <details>
   <summary>isEmptyString(str)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/f176e0a7-62e2-4782-b2ae-cb5cbf088627)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/f5563ba6-8a51-4a1f-ae5b-76c204e6bb8d)
 
 </details>
 
 <details>
   <summary>isEqual(arg1, arg2)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/289a8dc9-6b75-4d48-aa91-f0f49d9e9def)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/f5f8f928-d264-4459-a67a-d53e52af298b)
 
 </details>
 
 <details>
   <summary>isNotEqual(arg1, arg2)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/2a670126-4484-46b3-a043-5549bb6d55d5)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/07b05f1e-b520-4b56-8dc4-b7388965945e)
 
 </details>
 
