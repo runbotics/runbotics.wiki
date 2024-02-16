@@ -61,24 +61,45 @@ Result:
 <details>
   <summary>negation(arg)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/a1a1c0da-26d4-4f88-af00-06af3bdb836d)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/12d3fcc6-6a7d-4146-8662-b2e83fbafba9)
+
 
 </details>
 
 <details>
   <summary>decrement(arg)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/184c883b-53c1-45f7-af9e-12af377fe769)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/51ff4308-2c4e-48bb-8fab-e6c3eaecd392)
 
 </details>
 
 <details>
   <summary>increment(arg)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/72a868de-012a-45ff-bc1b-5df6395482ab)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/03273bea-e07d-402d-a821-ac57b3d09d7f)
 
 </details>
 
 <details>
   <summary>getLength(arg)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/c7a3b942-7f87-4226-899f-847ebd2a5ab6)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/a869490f-f1b4-4fd0-853e-9a2a99d2d64f)
 
 </details>
 
