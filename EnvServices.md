@@ -241,24 +241,54 @@ Result:
 <details>
   <summary>getCurrentDate(format?)</summary>
 
+* Without format:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/4eee89ab-5855-4cf6-913e-379da6de9384)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/2a635ea4-7682-4ff5-8b4c-9c0468472e48)
+
+* With format:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/3850c7e3-114a-4d22-977a-d31f13d7445a)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/cdd3b1ea-3a4c-4301-9663-4506996cec1c)
 
 </details>
 
 <details>
   <summary>getPreviousWorkday()</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/31148038-3c27-4292-90b9-71fa9b3d7598)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/f256a13f-f7d4-4575-a873-c002cfbcaf26)
 
 </details>
 
 <details>
   <summary>getFirstWorkingDayOfCurrentMonth(format?)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/aef8aa65-9df3-4b24-ae39-8a736547b81e)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/c805a881-f694-43eb-8809-62678335e818)
 
 </details>
 
 <details>
   <summary>getFirstWorkingDayOfFutureMonth(monthNumber, format?)</summary>
 
+![image](https://github.com/runbotics/runbotics/assets/41999745/1835fc70-0d73-49f6-b2ab-8a285dc7f3aa)
+
+Result:
+
+![image](https://github.com/runbotics/runbotics/assets/41999745/a78ec973-108e-4c5e-98fd-6b739f3442cd)
 
 </details>
 
