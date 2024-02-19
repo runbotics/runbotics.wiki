@@ -27,9 +27,9 @@ Modeler will suggest all available methods:
 
 
 ## Source
-Implementations of methods are in [CustomServices.ts](https://github.com/runbotics/runbotics/blob/develop/runbotics/runbotics-desktop/src/core/bpm/CustomServices.ts).
+Implementations of methods are in [CustomServices.ts](https://github.com/runbotics/runbotics/blob/master/runbotics/runbotics-desktop/src/core/bpm/CustomServices.ts).
 
-Suggestions are in [useOptions.ts](https://github.com/runbotics/runbotics/blob/develop/runbotics/runbotics-orchestrator-ui/src/src-app/hooks/useOptions.ts).
+Suggestions are in [useOptions.ts](https://github.com/runbotics/runbotics/blob/master/runbotics/runbotics-orchestrator-ui/src/src-app/hooks/useOptions.ts).
 
 
 ## Examples
