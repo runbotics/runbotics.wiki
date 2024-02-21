@@ -1,6 +1,6 @@
 [Overview](#overview)
 
-[Possibilites](#possibilities)
+[Possibilities](#possibilities)
 
 [Source files](#source)
 
@@ -10,10 +10,10 @@
 ## Overview
 EnvServices help with calculate value of new variable during initialization. 
 
-## Possibilites
+## Possibilities
 * Old way **$**:
 
-We can choose method from `environment.services.*` and arguments from `environment.variables.*`. For example `${enironment.services.getLength(envirionment.variables.var1)}`.
+We can choose method from `environment.services.*` and arguments from `environment.variables.*`. For example `${environment.services.getLength(environment.variables.var1)}`.
 
 * New way **#**:
 
