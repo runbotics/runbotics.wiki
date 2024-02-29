@@ -67,7 +67,7 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 </camunda:inputOutput>
 ```
 
-# Process Validationreda
+# Process Validation
 
 To save a process it needs to pass all the required validation. Whenever something changes in the modeler's state, validation will be triggered.
 
