@@ -67,6 +67,74 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 </camunda:inputOutput>
 ```
 
+# Import/Export
+
+Originally `bpmn-js` library generates `.bpmn` files but to enhance user experience out team introduced new file extension `.rbex` which includes in basic `bpmn` file RunBotics process configuration.
+Currently, it contains information about
+* bot system
+* whether process requires input data via attended form
+* attended form schema
+* whether process can be triggered by external API or email message
+
+```xml
+<runbotics:additionalInfo>
+  <runbotics:isTriggerable>
+    false
+  </runbotics:isTriggerable>
+  <runbotics:system>
+    {"name":"WINDOWS"}
+  </runbotics:system>
+  <runbotics:attendedForm>
+    <runbotics:isAttended>
+      true
+    </runbotics:isAttended>
+    <runbotics:executionInfo>
+      {
+        "schema": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "title": "Input",
+              "type": "string"
+            },
+            "output": {
+              "title": "Output",
+              "type": "string"
+            }
+          },
+          "required": [
+            "input",
+            "output"
+          ]
+        },
+        "uiSchema": {
+          "ui:order": [
+            "input",
+            "output"
+          ]
+        },
+        "formData": {
+          "input": "default input value"
+        }
+      }
+    </runbotics:executionInfo>
+  </runbotics:attendedForm>
+</runbotics:additionalInfo>
+```
+
+# Error handling
+To perform custom action whenever an error is thrown in action during it's execution you can use native BPMN `Error Boundary Event`.
+
+In order to create such event you need to select `Intermediate Event` from modeler's side panel. Place it onto chosen action and change it's type to `Error Boundary Event`.
+<p align="center" width="100%"><img width="189" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/8df61518-07da-4f60-8c1c-74e2983af663"></p>
+
+<p align="center" width="100%"><img width="305" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/e56030d8-a961-4028-88ad-0d2fb6bcaa80"></p>
+
+<p align="center" width="100%"><img width="400" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/6fc21565-1f84-4047-ae10-7e2b0077a066"></p>
+
+In the following example whenever browser will fail to start process will catch it and redirect process execution flow to the action that will log error details.
+
+<p align="center" width="100%"><img width="809" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/c2772782-ea6c-49c7-8ff5-edd80f2f8d46"></p>
 
 
 # Files structure
@@ -75,7 +143,7 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 +---components
 +---contexts
 +---hooks
-|   |   useModelerContext.ts  // allows us to use the modeler inside ProceessBuildView
+|   |   useModelerContext.ts  // allows us to use the modeler inside ProcessBuildView
 |   |   useProcessActionVariables.ts  // pulls variables from actions that create variables
 |   |   useProcessExport.ts  // exports the rbex file with the process
 |   |   useProcessGlobalVariables.ts  // pulls global variables defined in the process
