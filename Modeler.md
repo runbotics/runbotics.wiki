@@ -67,7 +67,7 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 </camunda:inputOutput>
 ```
 
-# Process Validation
+# Process Validationreda
 
 In order to save a process it needs to pass all the required validation. Whenever something changes in the modeler's state, validation will be triggered.
 
@@ -80,6 +80,8 @@ Application will make sure that your process pass:
 `Form Error` - has filled all required fields in each action's form
 
 `Canvas Error` - has only one `start event` at the process beginning
+
+<p align="center" width="100%"><img width="759" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/a7b08ea2-9140-4f81-ba39-3a1feee414b3"></p>
 
 # Import/Export
 
