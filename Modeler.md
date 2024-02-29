@@ -2,11 +2,11 @@
 
 ### Modeler 
 
-Modeler is a canvas on which we build processes. Implementation is based the `bpmn-js` library with our modifications. It can be found on the process build page. 
+Modeler is a canvas on which we build processes. Implementation is based on the `bpmn-js` library with our modifications. It can be found on the process build page. 
 
 ### Element/Shape
 
-Due to the inconsistency of the modeler, we use these terms interchangeably. Shape is a single standalone element inside the modeler. Shape consists of a couple of elements including `businessObject`, element coordinates, element call reference, etc. An action connection is also an element.
+Due to the inconsistency of the modeler, we use these terms interchangeably. The shape is a single standalone element inside the modeler. The shape consists of a couple of elements including `businessObject`, element coordinates, element call reference, etc. An action connection is also an element.
 
 ### Action
 
@@ -20,11 +20,11 @@ Actions are defined inside `runbotics-orchestrator-ui/src/src-app/Actions` and u
 
 ### External Action
 
-An external action is a type of an action that is not defined at `desktop` application. Source code is imported at `desktop` start up stage in the form of nodejs libraries. Graphical representation used in modeler's actions list is created at `Actions` page via [react-jsonschema-form](https://www.npmjs.com/package/@rjsf/core) package. All details on `Actions` page must match those defined in action's source code.
+An external action is a type of action that is not defined at the `desktop` application. Source code is imported at `desktop` start-up stage in the form of nodejs libraries. The graphical representation used in the modeler's actions list is created at `Actions` page via [react-jsonschema-form](https://www.npmjs.com/package/@rjsf/core) package. All details on `Actions` page must match those defined in the action's source code.
 
 ### EventBus
 
-EventBus is an object that emits and gives you the opportunity to subscribe to specific events inside the modeler. Example:
+EventBus is an object that emits and allows you to subscribe to specific events inside the modeler. Example:
 
 ```javascript
 const bus = modeler.get('eventBus');
@@ -47,8 +47,8 @@ FlowElement is a connection element between action and/or bpmn events (arrows).
 ### BusinessObject
 
 BusinessObject is the most important part of the element. Inside the business object we will find:
-* actionId - runbotics action identifier
-* validationError - boolean, based on this block is coloured
+* actionId - RunBotics action identifier
+* validationError - boolean, based on this block is colored
 * ExtensionElements - see [here](#ExtensionElements)
 * implementation - this is where the action is executed
 
@@ -57,7 +57,7 @@ BusinessObject is the most important part of the element. Inside the business ob
 ExtensionElements store, among other things, `inputParameters` and `outputParameters`
 
 ### Parameters
-`inputParameters` and `outputParameters` are part of the extension elements that store the data of the completed action form. It is based on them we generate xml and validate the forms example.
+`inputParameters` and `outputParameters` are part of the extension elements that store the data of the completed action form. Based on them modeler generates xml and validates the forms. Example.
 
 ```xml
 <camunda:inputOutput>
@@ -69,11 +69,11 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 
 # Process Validationreda
 
-In order to save a process it needs to pass all the required validation. Whenever something changes in the modeler's state, validation will be triggered.
+To save a process it needs to pass all the required validation. Whenever something changes in the modeler's state, validation will be triggered.
 
-**Only saved process can be executed on bot application!**
+**Only saved process can be executed on the bot application!**
 
-Application will make sure that your process pass:
+The application will make sure that your process passes:
 
 `Connection Error` - has all the elements connected with each other with at least one `flowElement`
 
@@ -85,12 +85,12 @@ Application will make sure that your process pass:
 
 # Import/Export
 
-Originally `bpmn-js` library generates `.bpmn` files but to enhance user experience out team introduced new file extension `.rbex` which includes in basic `bpmn` file RunBotics process configuration.
+Originally `bpmn-js` library generates `.bpmn` files but to enhance user experience our team introduced a new file extension `.rbex` which includes the basic `bpmn` file RunBotics process configuration.
 Currently, it contains information about
 * bot system
-* whether process requires input data via attended form
+* whether the process requires input data via an attended form
 * attended form schema
-* whether process can be triggered by external API or email message
+* whether the process can be triggered by external API or email message
 
 ```xml
 <runbotics:additionalInfo>
@@ -139,16 +139,16 @@ Currently, it contains information about
 ```
 
 # Error Handling
-To perform custom action whenever an error is thrown in action during it's execution you can use native BPMN `Error Boundary Event`.
+To perform custom action whenever an error is thrown in action during its execution you can use native BPMN `Error Boundary Event`.
 
-In order to create such event you need to select `Intermediate Event` from modeler's side panel. Place it onto chosen action and change it's type to `Error Boundary Event`.
+To create such an event you need to select `Intermediate Event` from the modeler's side panel. Place it onto the chosen action and change its type to `Error Boundary Event`.
 <p align="center" width="100%"><img width="189" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/8df61518-07da-4f60-8c1c-74e2983af663"></p>
 
 <p align="center" width="100%"><img width="305" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/e56030d8-a961-4028-88ad-0d2fb6bcaa80"></p>
 
 <p align="center" width="100%"><img width="400" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/6fc21565-1f84-4047-ae10-7e2b0077a066"></p>
 
-In the following example whenever browser will fail to start process will catch it and redirect process execution flow to the action that will log error details.
+In the following example whenever the browser fails to start process will catch it and redirect the process execution flow to the action that will log error details.
 
 <p align="center" width="100%"><img width="809" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/c2772782-ea6c-49c7-8ff5-edd80f2f8d46"></p>
 
@@ -218,7 +218,7 @@ In the following example whenever browser will fail to start process will catch 
 |   |   |   |   |       elementManipulation.ts  // functions that manipulate modeler elements
 |   |   |   |   |       elementParameters.ts  // functions for input and output parameters
 |   |   |   |   +---templates
-|   |   |   |           MapSchemaToElements.ts  // functions responsible for templates generation based on schema
+|   |   |   |           MapSchemaToElements.ts  // functions responsible for template generation based on schema
 |   |   +---ProcessConfigureView
 |   +---scheduler
   ```
