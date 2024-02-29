@@ -67,6 +67,20 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 </camunda:inputOutput>
 ```
 
+# Process Validation
+
+In order to save a process it needs to pass all the required validation. Whenever something changes in the modeler's state, validation will be triggered.
+
+**Only saved process can be executed on bot application!**
+
+Application will make sure that your process pass:
+
+`Connection Error` - has all the elements connected with each other with at least one `flowElement`
+
+`Form Error` - has filled all required fields in each action's form
+
+`Canvas Error` - has only one `start event` at the process beginning
+
 # Import/Export
 
 Originally `bpmn-js` library generates `.bpmn` files but to enhance user experience out team introduced new file extension `.rbex` which includes in basic `bpmn` file RunBotics process configuration.
@@ -122,7 +136,7 @@ Currently, it contains information about
 </runbotics:additionalInfo>
 ```
 
-# Error handling
+# Error Handling
 To perform custom action whenever an error is thrown in action during it's execution you can use native BPMN `Error Boundary Event`.
 
 In order to create such event you need to select `Intermediate Event` from modeler's side panel. Place it onto chosen action and change it's type to `Error Boundary Event`.
@@ -137,7 +151,7 @@ In the following example whenever browser will fail to start process will catch 
 <p align="center" width="100%"><img width="809" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/c2772782-ea6c-49c7-8ff5-edd80f2f8d46"></p>
 
 
-# Files structure
+# Files Structure
 ```md
 +---Actions  // here we define all internal actions
 +---components
