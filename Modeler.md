@@ -142,6 +142,8 @@ Currently, it contains information about
 
 RunBotics application supports creating templates based on available actions and BPMN elements. By nesting objects under fields corresponding to directions on the modeler relative to the parent element, you can create advanced action structures with their form data. [Here](https://github.com/runbotics/runbotics/tree/master/runbotics/runbotics-orchestrator-ui/src/src-app/views/process/ProcessBuildView/Modeler/templates/Template.types.ts) you can explore an in-depth structure of our template notation.
 
+<p align="center" width="100%"><img width="685" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/918d0ac7-4eaf-453f-91a8-0c0d6020ac84"></>
+
 ```js
 {
     label: 'API Template',
@@ -185,21 +187,23 @@ RunBotics application supports creating templates based on available actions and
 ```
 
 # Variables
-In RunBotics process you can create variable on couple of ways:
+In the RunBotics process you can create variables in a couple of ways:
 * define with `Variables` group actions
-* define based on output field of actions like `Run: TypeScript`
-* define at the process initialization via `attended form` or by starting child process
+* define based on the output field of actions like `Run: TypeScript`
+* define the process initialization via `attended form` or by starting a child process
 
-Each variable has it's own name. To use it as e.g. input of another process, type into the input field `#{yourVariableName}`. All available variables will be automatically suggested.
+Each variable has its name. To use it as e.g. input of another process, type into the input field `#{yourVariableName}`. All available variables will be automatically suggested.
 
 The variable's value will be resolved and substituted just before the start of action execution.
 
+<p align="center" width="100%"><img width="459" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/483670bd-5e6e-4f2e-804a-b341cb44a63c"></>
+
 ## Legacy
-Deprecated way to use variable is `${environment.variables.yourVariableName}` or `${environment.output.yourVariableName}` which will still work but its not suggested by the app.
+The deprecated way to use variables is `${environment.variables.yourVariableName}` or `${environment.output.yourVariableName}` which will still work but it's not suggested by the app.
 
 # Built-in Functions
 
-RunBotics application provides built-in functions that can modify or generate value based on process variables or fixed value. You can read more about them it [here](Sevices.md). 
+RunBotics application provides built-in functions that can modify or generate value based on process variables or fixed value. You can read more about them [here](https://github.com/runbotics/runbotics/wiki/Services). 
 
 # Error Handling
 To perform custom action whenever an error is thrown in action during its execution you can use native BPMN `Error Boundary Event`.
