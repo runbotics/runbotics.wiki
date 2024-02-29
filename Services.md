@@ -1,21 +1,12 @@
-[Overview](#overview)
-
-[Possibilities](#possibilities)
-
-[Source files](#source)
-
-[Examples](#examples)
-
-
 ## Overview
-EnvServices help with calculate value of new variable during initialization. 
+Services help with calculate value of new variable during initialization. 
 
 ## Possibilities
-* Old way **$**:
+### Old way **$**:
 
-We can choose method from `environment.services.*` and arguments from `environment.variables.*`. For example `${environment.services.getLength(environment.variables.var1)}`.
+We can choose method from `environment.services.*` and arguments from `environment.variables.*`. For example `${environment.services.getLength(environment.variables.var1)}`. This behaviour is still supported but not autocompleted by the app.
 
-* New way **#**:
+### New way **#**:
 
 In new way it's possible to call method and argument just by name, so above example will look like `#{getLength(var1)}`.
 
