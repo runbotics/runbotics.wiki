@@ -90,9 +90,13 @@ You can find the `processId` in the path on the runbotics process page: `/app/pr
 
 <table>
 <tr><td>name</td> <td>type</td> <td>data type</td><td>description</td></tr>
-<tr><td>variables</td><td>optional</td><td>email</td><td> </td></tr>
-<tr><td>callbackUrl</td><td>optional</td><td>string</td><td> </td></tr>
-<tr><td>queueCallbackUrl</td><td>optional</td><td>boolean</td><td> </td></tr>
+<tr><td>variables</td><td>optional</td><td>object</td><td>
+
+object of variables the process will be executed with. If `attended form` was defined and enabled, application will validate it based on required fields of the form
+</td></tr>
+<tr><td>callbackUrl</td><td>optional</td><td>string</td><td>address to which request will be sent when the process update has occurred</td></tr>
+<tr><td>queueCallbackUrl</td><td>optional</td><td>string</td><td>address to which request will be sent when the queue update has occurred</td></tr>
+<tr><td>timeout</td><td>optional</td><td>integer</td><td>time in milliseconds after process execution request will be removed from the queue when didn't reach bot searching phase</td></tr>
 </table>
 
 ##### Responses
@@ -109,10 +113,29 @@ You can find the `processId` in the path on the runbotics process page: `/app/pr
 
 ```json
 {
+  "queueProcessId": "<string>"
 }
 ```
 </td>
-<td>Returned if the request is successful.</td>
+<td>Returned if the request is successful</td>
+</tr>
+
+<tr>
+<td>400</td>
+<td>
+
+`application/json`
+</td>
+<td>
+
+```json
+{
+  "message": "You haven't provided variables for attended process: input",
+  "statusCode": 400
+}
+```
+</td>
+<td>Returned if provided data is invalid</td>
 </tr>
 
 <tr>
@@ -125,11 +148,49 @@ You can find the `processId` in the path on the runbotics process page: `/app/pr
 
 ```json
 {
-  
+  "statusCode": 401,
+  "message": "No auth token",
+  "error": "Unauthorized"
 }
 ```
 </td>
-<td>Returned if provided data is invalid.</td>
+<td>Returned if token was not provided or has expired</td>
+</tr>
+
+<tr>
+<td>403</td>
+<td>
+
+`application/json`
+</td>
+<td>
+
+```json
+{
+  "message": "Process \"1001\" is not triggerable",
+  "statusCode": 403
+}
+```
+</td>
+<td>Returned if requester does not have access to trigger the process or trigger feature has not been enabled</td>
+</tr>
+
+<tr>
+<td>404</td>
+<td>
+
+`application/json`
+</td>
+<td>
+
+```json
+{
+  "message": "Process (1234) does not exist",
+  "statusCode": 404
+}
+```
+</td>
+<td>Returned if process does not exist</td>
 </tr>
 
 </table>
@@ -138,9 +199,22 @@ You can find the `processId` in the path on the runbotics process page: `/app/pr
 
 #### Notifications
 
+By sending a request of process execution the requester can be notified about the updates related to the given process execution request. Notification were split into queue and process related.
+
+Notification requests are sent to valid `callbackUrl` and `queueCallbackUrl` provided in the request body. If those optional properties are not provided, it will be ignored by the app.
+
 ##### Process
 
-Notifications about start and finish of the process will be send on the URL passed as a `callbackUrl` in the process trigger request body.
+RunBotics will notify the requester when:
+
+* process has started
+* process could not be started due to lack of bots 
+* process execution failed
+* process has been terminated manually
+* process completed
+
+Notifications will be send on the URL passed as a `callbackUrl` in the process trigger request body.
+
 
 <details><summary>Query Parameters</summary>
 <table>
@@ -158,6 +232,27 @@ Notifications about start and finish of the process will be send on the URL pass
 
 ##### Queue
 
+RunBotics will notify the requester when:
+
+* change of the process position in the queue
+* deletion of the process from the queue
+* process became first process in the queue and application started to search for bot to execute it
+* timeout has been reached and process was removed from the queue
+
+Notifications will be send on the URL passed as a `queueCallbackUrl` in the process trigger request body.
+
+<details><summary>Query Parameters</summary>
+<table>
+<tr><td>name</td> <td>type</td> <td>data type</td><td>description</td></tr>
+<tr><td>type</td><td>required</td><td>'UPDATE' | 'ACTIVE' | 'REMOVE' | 'TIMEOUT'</td><td>type of queue update</td></tr>
+<tr><td>initialDate</td><td>required</td><td>ISO 8601 string</td><td>time when the process was added to the queue</td></tr>
+<tr><td>updateDate</td><td>required</td><td>ISO 8601 string</td><td>time of the update</td></tr>
+<tr><td>processQueueId</td><td>required</td><td>string</td><td>id of the process in the queue</td></tr>
+<tr><td>input</td><td>required</td><td>object</td><td>process input provided with start request</td></tr>
+<tr><td>processId</td><td>required</td><td>UUID</td><td>id of the process to execute</td></tr>
+<tr><td>queuePosition</td><td>optional</td><td>integer</td><td>current position of the process in the queue</td></tr>
+</table>
+</details>
 
 ## Configuration
 ## Scheduling
