@@ -289,4 +289,6 @@ To use global variable in the process simply add `Variables: Assign global` acti
 
 **Processes cannot mutate value of global variable which could affect other processes**
 
-## Notifications
+## Notification
+
+User can be notified by the application about process execution failure. Every subscriber will receive email message about process failure with link to exact execution in the history. Notification option is available at process configuration page.
