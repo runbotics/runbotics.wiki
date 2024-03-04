@@ -69,7 +69,7 @@ To be able to run a process in RunBotics through the API, you first need to obta
 
 #### Process Start
 
-You can find the `processId` in the path on the runbotics process page: `/app/processes/{processId}/{tabName}`
+You can find the `processId` in the path on the RunBotics process page: `/app/processes/{processId}/{tabName}`
 
 <details>
  <summary>
@@ -92,7 +92,7 @@ You can find the `processId` in the path on the runbotics process page: `/app/pr
 <tr><td>name</td> <td>type</td> <td>data type</td><td>description</td></tr>
 <tr><td>variables</td><td>optional</td><td>object</td><td>
 
-object of variables the process will be executed with. If `attended form` was defined and enabled, application will validate it based on required fields of the form
+object of variables the process will be executed with. If `attended form` was defined and enabled, the application will validate it based on required fields of the form
 </td></tr>
 <tr><td>callbackUrl</td><td>optional</td><td>string</td><td>address to which request will be sent when the process update has occurred</td></tr>
 <tr><td>queueCallbackUrl</td><td>optional</td><td>string</td><td>address to which request will be sent when the queue update has occurred</td></tr>
@@ -154,7 +154,7 @@ object of variables the process will be executed with. If `attended form` was de
 }
 ```
 </td>
-<td>Returned if token was not provided or has expired</td>
+<td>Returned if a token was not provided or has expired</td>
 </tr>
 
 <tr>
@@ -172,7 +172,7 @@ object of variables the process will be executed with. If `attended form` was de
 }
 ```
 </td>
-<td>Returned if requester does not have access to trigger the process or trigger feature has not been enabled</td>
+<td>Returned if the requester does not have access to trigger the process or the trigger feature has not been enabled</td>
 </tr>
 
 <tr>
@@ -199,9 +199,9 @@ object of variables the process will be executed with. If `attended form` was de
 
 #### Notifications
 
-By sending a request of process execution the requester can be notified about the updates related to the given process execution request. Notification were split into queue and process related.
+By sending a request of process execution the requester can be notified about the updates related to the given process execution request. Notifications were split into queue and process-related.
 
-Notification requests are sent to valid `callbackUrl` and `queueCallbackUrl` provided in the request body. If those optional properties are not provided, it will be ignored by the app.
+Notification requests are sent to valid `callbackUrl` and `queueCallbackUrl` provided in the request body. If those optional properties are not provided, they will be ignored by the app.
 
 ##### Process
 
@@ -213,7 +213,7 @@ RunBotics will notify the requester when:
 * process has been terminated manually
 * process completed
 
-Notifications will be send on the URL passed as a `callbackUrl` in the process trigger request body.
+Notifications will be sent on the URL passed as a `callbackUrl` in the process trigger request body.
 
 
 <details><summary>Query Parameters</summary>
@@ -236,10 +236,10 @@ RunBotics will notify the requester when:
 
 * change of the process position in the queue
 * deletion of the process from the queue
-* process became first process in the queue and application started to search for bot to execute it
-* timeout has been reached and process was removed from the queue
+* process became the first process in the queue and the application started to search for a bot to execute it
+* timeout has been reached and the process was removed from the queue
 
-Notifications will be send on the URL passed as a `queueCallbackUrl` in the process trigger request body.
+Notifications will be sent on the URL passed as a `queueCallbackUrl` in the process trigger request body.
 
 <details><summary>Query Parameters</summary>
 <table>
@@ -257,9 +257,9 @@ Notifications will be send on the URL passed as a `queueCallbackUrl` in the proc
 ## Configuration
 
 ## Attended Form
-Attended Form allows you to pass data in the form of input values and files to the process as variables. Depending on the form schema it can be mandatory to pass values to start the process. Form implementation is also used to validate external HTTP requests to start the process, if request's body does not satisfy required data, process won't be started and request will fail.
+Attended Form allows you to pass data in the form of input values and files to the process as variables. Depending on the form schema it can be mandatory to pass values to start the process. Form implementation is also used to validate external HTTP requests to start the process, if the request's body does not satisfy the required data, the process won't be started and the request will fail.
 
-Attended form can be created at the configuration page of each process. The left side contains a JSON editor for defining fields and widgets, while the right side contains a preview of the form.
+The attended form can be created on the configuration page of each process. The left side contains a JSON editor for defining fields and widgets, while the right side contains a preview of the form.
 The form uses `react-jsonschema-form` library to map its description into `Material UI` components. In the editor you can distinguish three sections:
 * `schema` definition of fields and variable types
 * `uiSchema` parameterization of fields
@@ -276,19 +276,24 @@ The form supports widgets for quickly implementing an action, such as.
 
 ## Scheduling
 
-RunBotics processes can be run automatically at the given day and time. At each process page on the `RUN` page user can create multiple schedules specifying time and frequency.
+RunBotics processes can be run automatically on a given day and time. At each process page on the `RUN` page user can create multiple schedules specifying time and frequency.
 
+<p align="center" width="100%"><img width="1304" alt="schedule" src="https://github.com/runbotics/runbotics/assets/44121335/3c96e623-43fe-4101-b9ce-9fba039c82c0"></p>
 
-**When [attended form](#attended-form) is defined and enabled user will be asked to fill attendance form with data for every scheduled process execution.**
+**When [attended form](#attended-form) is defined and enabled user will be asked to fill the attendance form with data for every scheduled process execution.**
 
 ## Global variables
 
-Global variables are variables that can be shared between processes. At `Global variables` page user can define multiple global variables in the form of string, boolean and list of strings.
+Global variables are variables that can be shared between processes. At the `Global variables` page user can define multiple global variables in the form of string, boolean and list of strings.
 
-To use global variable in the process simply add `Variables: Assign global` action and choose variable you want. Single action allows you to place multiple global variables at once. In next actions global variables will be accessible under its original name. User can modify or rename variable but its only is going to affect current variable's instance value.
+<p align="center" width="100%"><img width="948" alt="global" src="https://github.com/runbotics/runbotics/assets/44121335/ef989dc9-21f3-4dd3-8a82-7a7cf1767d4d"></p>
 
-**Processes cannot mutate value of global variable which could affect other processes**
+To use a global variable in the process simply add the `Variables: Assign global` action and choose the variable you want. Single action allows you to place multiple global variables at once. In the next actions, global variables will be accessible under their original name. Users can modify or rename the variable but it only is going to affect the current variable's instance value.
+
+**Processes cannot mutate the value of a global variable which could affect other processes**
 
 ## Notification
 
-User can be notified by the application about process execution failure. Every subscriber will receive email message about process failure with link to exact execution in the history. Notification option is available at process configuration page.
+Users can be notified by the application about process execution failure. Every subscriber will receive an email message about process failure with a link to the exact execution in the history. The notification option is available on the process configuration page.
+
+<p align="center" width="100%"><img width="379" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/b28adda5-abec-4990-932a-4b875f4bb5f1"></p>
