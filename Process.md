@@ -255,10 +255,8 @@ Notifications will be send on the URL passed as a `queueCallbackUrl` in the proc
 </details>
 
 ## Configuration
-## Scheduling
 
-
-## Attended form
+## Attended Form
 Attended Form allows you to pass data in the form of input values and files to the process as variables. Depending on the form schema it can be mandatory to pass values to start the process. Form implementation is also used to validate external HTTP requests to start the process, if request's body does not satisfy required data, process won't be started and request will fail.
 
 Attended form can be created at the configuration page of each process. The left side contains a JSON editor for defining fields and widgets, while the right side contains a preview of the form.
@@ -276,5 +274,19 @@ The form supports widgets for quickly implementing an action, such as.
 * `FileDropzoneWidget` renders a file-picker that allows uploading a file (e.g. xlsx). It will be accessible in a process as a path to the file on the cloud and can be downloaded on the bot with `Cloud File: Download` (OneDrive platform)
 * `DatePickerWidget` renders a date input field
 
+## Scheduling
+
+RunBotics processes can be run automatically at the given day and time. At each process page on the `RUN` page user can create multiple schedules specifying time and frequency.
+
+
+**When [attended form](#attended-form) is defined and enabled user will be asked to fill attendance form with data for every scheduled process execution.**
+
 ## Global variables
+
+Global variables are variables that can be shared between processes. At `Global variables` page user can define multiple global variables in the form of string, boolean and list of strings.
+
+To use global variable in the process simply add `Variables: Assign global` action and choose variable you want. Single action allows you to place multiple global variables at once. In next actions global variables will be accessible under its original name. User can modify or rename variable but its only is going to affect current variable's instance value.
+
+**Processes cannot mutate value of global variable which could affect other processes**
+
 ## Notifications
