@@ -259,7 +259,7 @@ Notifications will be sent on the URL passed as a `queueCallbackUrl` in the proc
 Every RunBotics process allows to configure:
 * [bot system](https://github.com/runbotics/runbotics/wiki/Bot#system)
 * [bot collection](https://github.com/runbotics/runbotics/wiki/Bot#collection)
-* type of [process output](https://github.com/runbotics/runbotics/wiki/Modeler/_edit#process-output)
+* type of [process output](https://github.com/runbotics/runbotics/wiki/Modeler#process-output)
 * [attended form](#attended-form)
 * triggability
 * [notification](#notification)
