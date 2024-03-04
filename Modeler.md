@@ -69,9 +69,9 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 
 ## Process Output
 
-In the process user can select **one** action, the output of which will be assigned to the process output object under `processOutput`. This value will be sent back to external API that triggered process execution or presented to the user at UI.
+In the process, user can select **one** action, the output of which will be assigned to the process output object under `processOutput`. This value will be sent back to the external API that triggered process execution or presented to the user at UI.
 
-Output property consists of selected action's output and state of variables at the end of execution. Example:
+Output property consists of the selected action's output and state of variables at the end of execution. Example:
 
 ```json
 {
@@ -83,7 +83,12 @@ Output property consists of selected action's output and state of variables at t
 }
 ```
 
-If at least one action in the process has process output option enabled, it will be highlighted with application's primary color and `See output` button will be accessible for finished process instances. Button reveals modal with selected data based on data type selected at configuration page.
+If at least one action in the process has the process output option enabled, it will be highlighted with the application's primary color and `See output` button will be accessible for finished process instances. The button reveals a modal with selected data based on the data type selected on the configuration page.
+
+<p align="center" width="100%"><img width="830" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/78102108-9d70-459e-8749-1d00d98048ad"></p>
+<p align="center" width="100%"><img width="832" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/a942530c-49e8-42fa-91d2-5cb8e725b783"></p>
+<p align="center" width="100%"><img width="670" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/274b3488-1acf-401e-b1ec-98dad7dd07ca"></p>
+
 
 ## Process Validation
 
