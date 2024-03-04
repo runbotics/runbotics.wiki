@@ -256,6 +256,20 @@ Notifications will be sent on the URL passed as a `queueCallbackUrl` in the proc
 
 ## Configuration
 
+Every RunBotics process allows to configure:
+* [bot system](https://github.com/runbotics/runbotics/wiki/Bot#system)
+* [bot collection](https://github.com/runbotics/runbotics/wiki/Bot#collection)
+* type of [process output](https://github.com/runbotics/runbotics/wiki/Modeler/_edit#process-output)
+* [attended form](#attended-form)
+* triggability
+* [notification](#notification)
+
+Discover the pinned links for further reading.
+
+### Process Trigger
+
+RunBotics processes are **not** triggerable by external APIs by default. To start process via http request first switch related option at configuration page, otherwise requests will be ignored.
+
 ## Attended Form
 Attended Form allows you to pass data in the form of input values and files to the process as variables. Depending on the form schema it can be mandatory to pass values to start the process. Form implementation is also used to validate external HTTP requests to start the process, if the request's body does not satisfy the required data, the process won't be started and the request will fail.
 
