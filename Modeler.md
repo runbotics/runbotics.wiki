@@ -1,4 +1,4 @@
-# Overview
+## Overview
 
 ### Modeler 
 
@@ -67,7 +67,25 @@ ExtensionElements store, among other things, `inputParameters` and `outputParame
 </camunda:inputOutput>
 ```
 
-# Process Validation
+## Process Output
+
+In the process user can select **one** action, the output of which will be assigned to the process output object under `processOutput`. This value will be sent back to external API that triggered process execution or presented to the user at UI.
+
+Output property consists of selected action's output and state of variables at the end of execution. Example:
+
+```json
+{
+  "processOutput": "Robotic process automation (RPA) is a form of business process automation that is based on software robots (bots) or artificial intelligence (AI) agents. It is sometimes referred to as software robotics (not to be confused with robot software).",
+  "variables": {
+    "tempFolder": "/usr/src/app/runbotics-desktop/temp",
+    "userEmail": "user@runbotics.com"
+  }
+}
+```
+
+If at least one action in the process has process output option enabled, it will be highlighted with application's primary color and `See output` button will be accessible for finished process instances. Button reveals modal with selected data based on data type selected at configuration page.
+
+## Process Validation
 
 To save a process it needs to pass all the required validation. Whenever something changes in the modeler's state, validation will be triggered.
 
@@ -83,7 +101,7 @@ The application will make sure that your process passes:
 
 <p align="center" width="100%"><img width="759" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/a7b08ea2-9140-4f81-ba39-3a1feee414b3"></p>
 
-# Import/Export
+## Import/Export
 
 Originally `bpmn-js` library generates `.bpmn` files but to enhance user experience our team introduced a new file extension `.rbex` which includes the basic `bpmn` file RunBotics process configuration.
 Currently, it contains information about
@@ -138,11 +156,11 @@ Currently, it contains information about
 </runbotics:additionalInfo>
 ```
 
-# Templates
+## Templates
 
 RunBotics application supports creating templates based on available actions and BPMN elements. By nesting objects under fields corresponding to directions on the modeler relative to the parent element, you can create advanced action structures with their form data. [Here](https://github.com/runbotics/runbotics/tree/master/runbotics/runbotics-orchestrator-ui/src/src-app/views/process/ProcessBuildView/Modeler/templates/Template.types.ts) you can explore an in-depth structure of our template notation.
 
-<p align="center" width="100%"><img width="685" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/918d0ac7-4eaf-453f-91a8-0c0d6020ac84"></>
+<p align="center" width="100%"><img width="685" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/918d0ac7-4eaf-453f-91a8-0c0d6020ac84"></p>
 
 ```js
 {
@@ -186,7 +204,7 @@ RunBotics application supports creating templates based on available actions and
 }
 ```
 
-# Variables
+## Variables
 In the RunBotics process you can create variables in a couple of ways:
 * define with `Variables` group actions
 * define based on the output field of actions like `Run: TypeScript`
@@ -196,16 +214,16 @@ Each variable has its name. To use it as e.g. input of another process, type int
 
 The variable's value will be resolved and substituted just before the start of action execution.
 
-<p align="center" width="100%"><img width="459" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/483670bd-5e6e-4f2e-804a-b341cb44a63c"></>
+<p align="center" width="100%"><img width="459" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/483670bd-5e6e-4f2e-804a-b341cb44a63c"></p>
 
-## Legacy
+### Legacy
 The deprecated way to use variables is `${environment.variables.yourVariableName}` or `${environment.output.yourVariableName}` which will still work but it's not suggested by the app.
 
-# Built-in Functions
+## Built-in Functions
 
 RunBotics application provides built-in functions that can modify or generate value based on process variables or fixed value. You can read more about them [here](https://github.com/runbotics/runbotics/wiki/Services). 
 
-# Error Handling
+## Error Handling
 To perform custom action whenever an error is thrown in action during its execution you can use native BPMN `Error Boundary Event`.
 
 To create such an event you need to select `Intermediate Event` from the modeler's side panel. Place it onto the chosen action and change its type to `Error Boundary Event`.
@@ -220,7 +238,7 @@ In the following example whenever the browser fails to start process will catch 
 <p align="center" width="100%"><img width="809" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/c2772782-ea6c-49c7-8ff5-edd80f2f8d46"></p>
 
 
-# Files Structure
+## Files Structure
 ```md
 +---Actions  // here we define all internal actions
 +---components
