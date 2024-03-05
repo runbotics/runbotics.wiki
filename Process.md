@@ -266,9 +266,11 @@ Every RunBotics process allows to configure:
 
 Discover the pinned links for further reading.
 
+<p align="center" width="100%"><img width="340" alt="image" src="https://github.com/runbotics/runbotics/assets/44121335/e4a944ec-c0d5-4dd4-b37a-385c37f95c6f"></p>
+
 ### Process Trigger
 
-RunBotics processes are **not** triggerable by external APIs by default. To start process via http request first switch related option at configuration page, otherwise requests will be ignored.
+RunBotics processes are **not** triggerable by external APIs by default. To start process via http request first switch related option at the configuration page, otherwise, requests will be ignored.
 
 ## Attended Form
 Attended Form allows you to pass data in the form of input values and files to the process as variables. Depending on the form schema it can be mandatory to pass values to start the process. Form implementation is also used to validate external HTTP requests to start the process, if the request's body does not satisfy the required data, the process won't be started and the request will fail.
