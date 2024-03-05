@@ -254,6 +254,36 @@ Notifications will be sent on the URL passed as a `queueCallbackUrl` in the proc
 </table>
 </details>
 
+### Email
+
+RunBotics processes can be triggered by an email message. This feature relies on Microsoft Outlook mailbox and it's webhook API.
+
+#### Prerequisites
+1. Make sure that you have created application's registry on Azure
+2. Provide required environment variables
+`MS_TENANT_ID`, `MS_CLIENT_ID`, `MS_CLIENT_SECRET`, `MS_USERNAME`, `MS_PASSWORD`
+3. Make sure that endpoints `/scheduler/notifications/email` and `/scheduler/notifications/email/lifecycle` can be accessed by an external API
+
+#### Process Configuration
+Due to lack of email message validation, only public processes are allowed to be triggered by email.
+1. Change process access to public
+2. Enable trigger option at configuration page
+3. Optionally, configure attended form - email message will be validated with it
+
+#### Email Message
+1. Recipient's address should match email defined at Azure registry
+2. Subject should contain only process id number
+3. Email body is a place for process input variables. You can provide them in the form of JSON object or by more simple notation:
+
+```
+variable1 = example value of variable1
+variable2 = another variable
+variable3 = 2137
+```
+**Every variable should be defined in a single line**
+
+4. Attachments' names should reflect process variables' names 
+
 ## Configuration
 
 Every RunBotics process allows to configure:
