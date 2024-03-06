@@ -1,1 +1,1 @@
-Welcome to the runbotics wiki!
+Welcome to the RunBotics wiki!
